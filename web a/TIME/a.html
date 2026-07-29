@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>24 hour clock</title>
+</head>
+<style>
+    body{
+        background-color: aqua;
+        text-align: center;
+        margin: 2cm;
+        color: red;
+    }
+</style>
+<body onload="time()">
+    <h1>24 Hour clock</h1>
+    <h2 id="paste"></h2>
+    
+</body>
+<script>
+    function time()
+    {
+        const today = new Date();
+        
+        let h = today.getHours();
+        let m = today.getMinutes();
+        let s = today.getSeconds();
+
+        h = checkTime(h);
+        m = checkTime(m);
+        s = checkTime(s);
+        
+        document.getElementById("paste").innerHTML = h+" : "+m+" : "+s;
+        setTimeout(time,1000);
+    
+        function checkTime(i)
+        {
+            
+            if(i < 10)
+            {
+                i = "0" + i;
+            }
+            return i;
+
+        }
+
+
+    }
+
+</script>
+</html>

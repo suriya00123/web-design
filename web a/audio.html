@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Audio controls</title>
+    <style>
+        button{
+            border-radius: 0.5cm;
+            width: 3cm;
+            height: 0.7cm;
+            
+        }
+        body{
+            text-align: center;
+            line-height: 0.9cm;
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <br>
+    <h1>Audio Push and Play Button</h1>
+    <audio id="audio" controls>
+        <source src="music.mp3">
+    </audio><br>
+
+    <button onclick="playAudio()"> Play</button>
+    &nbsp;&nbsp;
+    <button onclick="pauseAudio()"> Pause</button>
+
+</body>
+<script>
+    
+    let audio = document.getElementById("audio");
+    
+    function playAudio()
+    { 
+        audio.play();
+    }
+    function pauseAudio()
+    { 
+        audio.pause();
+    }
+</script>
+
+</html>
